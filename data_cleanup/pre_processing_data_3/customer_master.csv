@@ -1,0 +1,13 @@
+customer_id,Full Name,email,city,country,customer_since,segment
+C001,Ana Silva,ana.silva@email.com,Porto,Portugal,2022-03-10,Premium
+C002,João Costa,joao.costa@email.com,Lisboa,Portugal,2021-07-22,Standard
+C003,Maria Santos,maria.santos@email.com,Lisboa,Portugal,2023-01-05,Standard
+C004,Pedro Oliveira,pedro.oliveira@email.com,Lisboa,Portugal,2022-11-30,Premium
+C005,Carla Mendes,carla.mendes@email.com,Braga,Portugal,2023-06-14,Standard
+C006,Rui Ferreira,rui.ferreira@email.com,Lisboa,Portugal,2020-05-18,Premium
+C007,Inês Rodrigues,ines.rodrigues@email.com,Porto,Portugal,2022-08-09,Standard
+C008,Tiago Alves,tiago.alves@email.com,Porto,Portugal,2023-09-01,Standard
+C009,Sofia Carvalho,sofia.carvalho@email.com,Coimbra,Portugal,2021-12-20,Premium
+C010,Bruno Martins,bruno.martins@email.com,Faro,Portugal,2023-03-17,Standard
+C011,Filipa Nunes,filipa.nunes@email.com,Évora,Portugal,2024-01-02,Standard
+C013,Luísa Pinto,luisa.pinto@email.com,Setúbal,Portugal,2022-06-25,Standard
